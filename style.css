@@ -1,0 +1,235 @@
+body {
+    background: url("imagens/6263904-fundo-abstrato-branco-pano-de-fundo-para-design-de-apresentacao-para-site-gratis-foto.jpg");
+    font-family: Arial, sans-serif;
+    padding: 0;
+    margin: 0;
+    
+}
+#menu {
+    background: transparent ;
+    padding: 15px 0;
+    text-align: center;
+
+}
+
+a{
+    color: #3c3c3c;
+    text-decoration: home;
+    padding: 15px;
+}
+#menu ul li { display: inline; 
+
+}
+
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  border-radius: 10rem;
+  color: #000000;
+  text-transform: uppercase;
+  font-size: 1rem;
+  letter-spacing: 0.15rem;
+  transition: all 0.5s;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+.button:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #7c7c7c;
+  border-radius: 10rem;
+  z-index: -2;
+}
+.button:before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 100%;
+  background-color: #468d5b;
+  transition: all 0.3s;
+  border-radius: 10rem;
+  z-index: -1;
+}
+.button:hover {
+  color: #fff;
+}
+.button:hover:before {
+  width: 100%;
+}
+
+* {
+  font-family: Arial;
+  text-decoration: none;
+  }
+.container {
+  padding-top: 50px;
+  margin: 0 auto;
+  width: 100%;
+  text-align: center;
+}
+
+span {
+  display: block;
+  margin-top: 2rem;
+  font-size: 0.7rem;
+  color: #777;
+}
+span a {
+  font-size: 0.7rem;
+  color: #000000;
+  text-decoration: underline;
+}
+.rodape-direitos{
+  position: static;
+  font-family: "Lugrasimo", cursive;
+  bottom: 0;
+  left: 0;  
+  width: 100%;
+  background-color:#696969;
+  color: #000000;
+  text-align: center;
+  padding: 20px 0;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+  z-index: 3;
+}
+
+.titulo {
+ 
+  color: #000000;
+  padding: 20px;
+  text-align: center;
+  font-family: "Lugrasimo", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: large;
+}
+.subtitulo{
+  color: #000000;
+  padding: 20px;
+  text-align: center;
+  font-family: "Lugrasimo", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: large;
+}
+
+.sobre {
+  border: 10px; ;
+  padding: 20px;
+  text-align: justify;
+}
+
+.sobre h1{
+  text-align: center;
+  color: rgb(0, 0, 0);
+  font-family: "Lugrasimmo", cursive;
+  font-weight: 500;
+  font-style: normal;
+  font-size: large;
+}
+
+.sobre p{
+  color: rgb(0, 0, 0);
+  font-family: "Lugrasimo", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: large;
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+h2 { 
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 20px;
+}
+
+.site{
+  text-align: justify;
+  padding: 20px;
+  border: 10px;
+}
+.site p{
+  color: rgb(0, 0, 0);
+  font-family: "Lugrasimo", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: large;
+  
+}
+
+.contaainer {
+  text-align: justify;
+  padding: 20px;
+}
+.contaainer p{
+  color: rgb(0, 0, 0);
+  font-family: "Lugrasimo", cursive;
+  font-weight: 400;
+  font-size: large;
+  margin-left: 100px;
+  margin-right: 200px;
+}
+.contaainer h6{
+  margin: 10px;
+  padding: auto;
+  color:rgb(0, 0, 0);
+  font-family: "Lugrasimo", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: large;
+  margin-left: 100px;
+  margin-right: 200px;
+}
+
+.contaainer h4{
+  margin: 10px;
+  padding: auto;
+  color:rgb(0, 0, 0);
+  font-family: "Lugrasimo", cursive;
+  font-weight: bold;
+  font-style: normal;
+  font-size: large;
+  margin-left: 100px;
+  margin-right: 200px;
+}
+.contaainer ul{
+ 
+  margin: 5px;
+  padding: 20px;
+  color: rgb(0, 0, 0);
+  font-family: "Lugrasimo", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: large;
+  margin-left: 100px;
+  margin-right: 200px;
+}
+
+.contaainer li{
+  display: list-item;
+  margin: 1px;
+  color: rgb(0, 0, 0);
+  font-family: "Lugrasimo", cursive;
+  margin-left: 100px;
+  margin-right: 200px;
+}
+
+.centralizada {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
